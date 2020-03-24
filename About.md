@@ -8,3 +8,5 @@ The goal of this tool is to integrate a strong risk analysis based resource plan
 * Stakeholders identified a 6-step process for successful resource and mutual aid planning. This tool helps to address steps 1 - 3.
 
 ![Resource Management Planning Tool Diagram](https://napsg.maps.arcgis.com/sharing/rest/content/items/ed3416a2123343d7b6bca0c336b4c596/data)
+
+For more information, please visit the NAPSG website: https://www.napsgfoundation.org/ or to locate the tool within ArcGIS Online visit: https://napsg.maps.arcgis.com/home/item.html?id=b7f77e3cf7154928b68bb70ec46de5fe
